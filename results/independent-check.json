@@ -1,0 +1,20 @@
+{
+  "contexts_checked": 1950,
+  "method": "exhaustive exact determinants of all relevant minors; certificate and witness multiplication",
+  "summary": {
+    "contexts": 1950,
+    "determined": 915,
+    "baseline_wrong": 690,
+    "ambiguous_baseline_matches_truth": 345,
+    "presence_accept": 1788,
+    "presence_false_assurance": 873,
+    "presence_unnecessary_rejection": 0,
+    "presence_accepted_wrong_prediction": 582,
+    "full_rank_accept": 624,
+    "full_rank_false_assurance": 0,
+    "full_rank_unnecessary_rejection": 291,
+    "full_rank_accepted_wrong_prediction": 0,
+    "ambiguous": 1035
+  },
+  "study_file_sha256": "6e39b43c9659e439d6889d29aff0ae79b5160376d94ef5a942d892d1bed37f52"
+}

@@ -1,0 +1,21 @@
+{
+  "known_answers": 7,
+  "mutations_rejected": [
+    "determined",
+    "rank",
+    "null_direction",
+    "witness_plus",
+    "certificate",
+    "baseline_prediction"
+  ],
+  "malformed_rejected": 5,
+  "invariances": {
+    "row_reversal": 1950,
+    "row_replication": 1950,
+    "column_permutation": 1950,
+    "outcome_units": 1950,
+    "shared_baseline": 1950
+  },
+  "replay_byte_identical": true,
+  "replay_sha256": "6e39b43c9659e439d6889d29aff0ae79b5160376d94ef5a942d892d1bed37f52"
+}

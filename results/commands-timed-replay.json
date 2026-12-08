@@ -1,0 +1,53 @@
+[
+  {
+    "command": [
+      "python3",
+      "research/study.py"
+    ],
+    "seconds": 0.14014808300271397,
+    "returncode": 0,
+    "stdout": "{\n  \"schema\": \"composition-witness-results-v1\",\n  \"seal\": {\n    \"sealed_utc\": \"2026-12-08T03:49:46.846623+00:00\",\n    \"files\": {\n      \"PROTOCOL.md\": \"6543fa4d2f16512abdf405926ad127a5a73bb6c67f83a23d33f0fdccf9de5f1a\",\n      \"research/generate_inputs.py\": \"6354b584f25cac497f565528c307ac17029eecf6aa946172789411f643996a49\",\n      \"inputs/cohort.json\": \"50061f795092709987bd397ad39aee3b9f5e8d8a21c23cb92d2f834caad65783\"\n    }\n  },\n  \"scope\": \"Authored exact three-module linear additive specialization; no paper benchmark execution\",\n  \"designs\": 25,\n  \"datasets\": 75,\n  \"targets_per_dataset\": 26,\n  \"summary\": {\n    \"contexts\": 1950,\n    \"determined\": 915,\n    \"baseline_wrong\": 690,\n    \"ambiguous_baseline_matches_truth\": 345,\n    \"presence_accept\": 1788,\n    \"presence_false_assurance\": 873,\n    \"presence_unnecessary_rejection\": 0,\n    \"presence_accepted_wrong_prediction\": 582,\n    \"full_rank_accept\": 624,\n    \"full_rank_false_assurance\": 0,\n    \"full_rank_unnecessary_rejection\": 291,\n    \"full_rank_accepted_wrong_prediction\": 0,\n    \"ambiguous\": 1035\n  }\n}\n",
+    "stderr": ""
+  },
+  {
+    "command": [
+      "python3",
+      "research/check_study.py"
+    ],
+    "seconds": 0.17465512500348268,
+    "returncode": 0,
+    "stdout": "{\n  \"contexts_checked\": 1950,\n  \"method\": \"exhaustive exact determinants of all relevant minors; certificate and witness multiplication\",\n  \"summary\": {\n    \"contexts\": 1950,\n    \"determined\": 915,\n    \"baseline_wrong\": 690,\n    \"ambiguous_baseline_matches_truth\": 345,\n    \"presence_accept\": 1788,\n    \"presence_false_assurance\": 873,\n    \"presence_unnecessary_rejection\": 0,\n    \"presence_accepted_wrong_prediction\": 582,\n    \"full_rank_accept\": 624,\n    \"full_rank_false_assurance\": 0,\n    \"full_rank_unnecessary_rejection\": 291,\n    \"full_rank_accepted_wrong_prediction\": 0,\n    \"ambiguous\": 1035\n  },\n  \"study_file_sha256\": \"6e39b43c9659e439d6889d29aff0ae79b5160376d94ef5a942d892d1bed37f52\"\n}\n",
+    "stderr": ""
+  },
+  {
+    "command": [
+      "python3",
+      "research/check_controls.py"
+    ],
+    "seconds": 1.579155500003253,
+    "returncode": 0,
+    "stdout": "{\n  \"known_answers\": 7,\n  \"mutations_rejected\": [\n    \"determined\",\n    \"rank\",\n    \"null_direction\",\n    \"witness_plus\",\n    \"certificate\",\n    \"baseline_prediction\"\n  ],\n  \"malformed_rejected\": 5,\n  \"invariances\": {\n    \"row_reversal\": 1950,\n    \"row_replication\": 1950,\n    \"column_permutation\": 1950,\n    \"outcome_units\": 1950,\n    \"shared_baseline\": 1950\n  },\n  \"replay_byte_identical\": true,\n  \"replay_sha256\": \"6e39b43c9659e439d6889d29aff0ae79b5160376d94ef5a942d892d1bed37f52\"\n}\n",
+    "stderr": ""
+  },
+  {
+    "command": [
+      "python3",
+      "build.py"
+    ],
+    "seconds": 0.03960912500042468,
+    "returncode": 0,
+    "stdout": "{\n  \"script\": \"app.427eeda84d27ae35.js\",\n  \"payload_bytes\": 799627,\n  \"payload_sha256\": \"dae847d4c26885bba1924714c72a2351b4de0adcae0858c5119f4f02c00a8ace\"\n}\n",
+    "stderr": ""
+  },
+  {
+    "command": [
+      "node",
+      "--check",
+      "src/app.js"
+    ],
+    "seconds": 0.04935354200279107,
+    "returncode": 0,
+    "stdout": "",
+    "stderr": ""
+  }
+]
