@@ -1,0 +1,3218 @@
+{
+  "schema": "composition-witness-inputs-v1",
+  "modules": [
+    "A",
+    "B",
+    "C"
+  ],
+  "designs": [
+    {
+      "id": 1,
+      "family": "bundled-pair",
+      "counts": [
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          0
+        ]
+      ],
+      "permutation": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "id": 2,
+      "family": "bundled-pair",
+      "counts": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          1
+        ]
+      ],
+      "permutation": [
+        0,
+        2,
+        1
+      ]
+    },
+    {
+      "id": 3,
+      "family": "bundled-pair",
+      "counts": [
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          0
+        ]
+      ],
+      "permutation": [
+        2,
+        0,
+        1
+      ]
+    },
+    {
+      "id": 4,
+      "family": "all-together",
+      "counts": [
+        [
+          1,
+          1,
+          1
+        ]
+      ],
+      "permutation": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "id": 5,
+      "family": "paired-cycle",
+      "counts": [
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          0
+        ]
+      ],
+      "permutation": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "id": 6,
+      "family": "singleton-basis",
+      "counts": [
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ]
+      ],
+      "permutation": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "id": 7,
+      "family": "proportional",
+      "counts": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          2
+        ]
+      ],
+      "permutation": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "id": 8,
+      "family": "missing-module",
+      "counts": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ]
+      ],
+      "permutation": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "id": 9,
+      "family": "missing-module",
+      "counts": [
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          0
+        ]
+      ],
+      "permutation": [
+        0,
+        2,
+        1
+      ]
+    },
+    {
+      "id": 10,
+      "family": "missing-module",
+      "counts": [
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "permutation": [
+        2,
+        0,
+        1
+      ]
+    },
+    {
+      "id": 11,
+      "family": "linked-ratio",
+      "counts": [
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          2,
+          0
+        ]
+      ],
+      "permutation": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "id": 12,
+      "family": "linked-ratio",
+      "counts": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          2
+        ]
+      ],
+      "permutation": [
+        0,
+        2,
+        1
+      ]
+    },
+    {
+      "id": 13,
+      "family": "linked-ratio",
+      "counts": [
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          2,
+          1,
+          0
+        ]
+      ],
+      "permutation": [
+        1,
+        0,
+        2
+      ]
+    },
+    {
+      "id": 14,
+      "family": "linked-ratio",
+      "counts": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          2,
+          0,
+          1
+        ]
+      ],
+      "permutation": [
+        1,
+        2,
+        0
+      ]
+    },
+    {
+      "id": 15,
+      "family": "linked-ratio",
+      "counts": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          1,
+          0,
+          0
+        ]
+      ],
+      "permutation": [
+        2,
+        0,
+        1
+      ]
+    },
+    {
+      "id": 16,
+      "family": "linked-ratio",
+      "counts": [
+        [
+          0,
+          2,
+          1
+        ],
+        [
+          1,
+          0,
+          0
+        ]
+      ],
+      "permutation": [
+        2,
+        1,
+        0
+      ]
+    },
+    {
+      "id": 17,
+      "family": "coupled-chain",
+      "counts": [
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          0
+        ]
+      ],
+      "permutation": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "id": 18,
+      "family": "coupled-chain",
+      "counts": [
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          1
+        ]
+      ],
+      "permutation": [
+        0,
+        2,
+        1
+      ]
+    },
+    {
+      "id": 19,
+      "family": "coupled-chain",
+      "counts": [
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          0
+        ]
+      ],
+      "permutation": [
+        1,
+        0,
+        2
+      ]
+    },
+    {
+      "id": 20,
+      "family": "repeat-separates",
+      "counts": [
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          2,
+          1,
+          0
+        ]
+      ],
+      "permutation": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "id": 21,
+      "family": "repeat-separates",
+      "counts": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          2,
+          0,
+          1
+        ]
+      ],
+      "permutation": [
+        0,
+        2,
+        1
+      ]
+    },
+    {
+      "id": 22,
+      "family": "repeat-separates",
+      "counts": [
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          2,
+          0
+        ]
+      ],
+      "permutation": [
+        1,
+        0,
+        2
+      ]
+    },
+    {
+      "id": 23,
+      "family": "repeat-separates",
+      "counts": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          2
+        ]
+      ],
+      "permutation": [
+        1,
+        2,
+        0
+      ]
+    },
+    {
+      "id": 24,
+      "family": "repeat-separates",
+      "counts": [
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          2,
+          1
+        ],
+        [
+          1,
+          0,
+          0
+        ]
+      ],
+      "permutation": [
+        2,
+        0,
+        1
+      ]
+    },
+    {
+      "id": 25,
+      "family": "repeat-separates",
+      "counts": [
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          1,
+          0,
+          0
+        ]
+      ],
+      "permutation": [
+        2,
+        1,
+        0
+      ]
+    }
+  ],
+  "datasets": [
+    {
+      "id": 1,
+      "design_id": 1,
+      "family": "bundled-pair",
+      "world": 1,
+      "observations": [
+        {
+          "counts": [
+            0,
+            0,
+            1
+          ],
+          "t0": 0,
+          "t1": -1
+        },
+        {
+          "counts": [
+            1,
+            1,
+            0
+          ],
+          "t0": 0,
+          "t1": 7
+        }
+      ],
+      "authoring_truth_effects": [
+        2,
+        5,
+        -1
+      ]
+    },
+    {
+      "id": 2,
+      "design_id": 1,
+      "family": "bundled-pair",
+      "world": 2,
+      "observations": [
+        {
+          "counts": [
+            0,
+            0,
+            1
+          ],
+          "t0": 0,
+          "t1": 4
+        },
+        {
+          "counts": [
+            1,
+            1,
+            0
+          ],
+          "t0": 0,
+          "t1": -2
+        }
+      ],
+      "authoring_truth_effects": [
+        -3,
+        1,
+        4
+      ]
+    },
+    {
+      "id": 3,
+      "design_id": 1,
+      "family": "bundled-pair",
+      "world": 3,
+      "observations": [
+        {
+          "counts": [
+            0,
+            0,
+            1
+          ],
+          "t0": 0,
+          "t1": 0
+        },
+        {
+          "counts": [
+            1,
+            1,
+            0
+          ],
+          "t0": 0,
+          "t1": 0
+        }
+      ],
+      "authoring_truth_effects": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": 4,
+      "design_id": 2,
+      "family": "bundled-pair",
+      "world": 1,
+      "observations": [
+        {
+          "counts": [
+            0,
+            1,
+            0
+          ],
+          "t0": 0,
+          "t1": 5
+        },
+        {
+          "counts": [
+            1,
+            0,
+            1
+          ],
+          "t0": 0,
+          "t1": 1
+        }
+      ],
+      "authoring_truth_effects": [
+        2,
+        5,
+        -1
+      ]
+    },
+    {
+      "id": 5,
+      "design_id": 2,
+      "family": "bundled-pair",
+      "world": 2,
+      "observations": [
+        {
+          "counts": [
+            0,
+            1,
+            0
+          ],
+          "t0": 0,
+          "t1": 1
+        },
+        {
+          "counts": [
+            1,
+            0,
+            1
+          ],
+          "t0": 0,
+          "t1": 1
+        }
+      ],
+      "authoring_truth_effects": [
+        -3,
+        1,
+        4
+      ]
+    },
+    {
+      "id": 6,
+      "design_id": 2,
+      "family": "bundled-pair",
+      "world": 3,
+      "observations": [
+        {
+          "counts": [
+            0,
+            1,
+            0
+          ],
+          "t0": 0,
+          "t1": 0
+        },
+        {
+          "counts": [
+            1,
+            0,
+            1
+          ],
+          "t0": 0,
+          "t1": 0
+        }
+      ],
+      "authoring_truth_effects": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": 7,
+      "design_id": 3,
+      "family": "bundled-pair",
+      "world": 1,
+      "observations": [
+        {
+          "counts": [
+            0,
+            1,
+            1
+          ],
+          "t0": 0,
+          "t1": 4
+        },
+        {
+          "counts": [
+            1,
+            0,
+            0
+          ],
+          "t0": 0,
+          "t1": 2
+        }
+      ],
+      "authoring_truth_effects": [
+        2,
+        5,
+        -1
+      ]
+    },
+    {
+      "id": 8,
+      "design_id": 3,
+      "family": "bundled-pair",
+      "world": 2,
+      "observations": [
+        {
+          "counts": [
+            0,
+            1,
+            1
+          ],
+          "t0": 0,
+          "t1": 5
+        },
+        {
+          "counts": [
+            1,
+            0,
+            0
+          ],
+          "t0": 0,
+          "t1": -3
+        }
+      ],
+      "authoring_truth_effects": [
+        -3,
+        1,
+        4
+      ]
+    },
+    {
+      "id": 9,
+      "design_id": 3,
+      "family": "bundled-pair",
+      "world": 3,
+      "observations": [
+        {
+          "counts": [
+            0,
+            1,
+            1
+          ],
+          "t0": 0,
+          "t1": 0
+        },
+        {
+          "counts": [
+            1,
+            0,
+            0
+          ],
+          "t0": 0,
+          "t1": 0
+        }
+      ],
+      "authoring_truth_effects": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": 10,
+      "design_id": 4,
+      "family": "all-together",
+      "world": 1,
+      "observations": [
+        {
+          "counts": [
+            1,
+            1,
+            1
+          ],
+          "t0": 0,
+          "t1": 6
+        }
+      ],
+      "authoring_truth_effects": [
+        2,
+        5,
+        -1
+      ]
+    },
+    {
+      "id": 11,
+      "design_id": 4,
+      "family": "all-together",
+      "world": 2,
+      "observations": [
+        {
+          "counts": [
+            1,
+            1,
+            1
+          ],
+          "t0": 0,
+          "t1": 2
+        }
+      ],
+      "authoring_truth_effects": [
+        -3,
+        1,
+        4
+      ]
+    },
+    {
+      "id": 12,
+      "design_id": 4,
+      "family": "all-together",
+      "world": 3,
+      "observations": [
+        {
+          "counts": [
+            1,
+            1,
+            1
+          ],
+          "t0": 0,
+          "t1": 0
+        }
+      ],
+      "authoring_truth_effects": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": 13,
+      "design_id": 5,
+      "family": "paired-cycle",
+      "world": 1,
+      "observations": [
+        {
+          "counts": [
+            0,
+            1,
+            1
+          ],
+          "t0": 0,
+          "t1": 4
+        },
+        {
+          "counts": [
+            1,
+            0,
+            1
+          ],
+          "t0": 0,
+          "t1": 1
+        },
+        {
+          "counts": [
+            1,
+            1,
+            0
+          ],
+          "t0": 0,
+          "t1": 7
+        }
+      ],
+      "authoring_truth_effects": [
+        2,
+        5,
+        -1
+      ]
+    },
+    {
+      "id": 14,
+      "design_id": 5,
+      "family": "paired-cycle",
+      "world": 2,
+      "observations": [
+        {
+          "counts": [
+            0,
+            1,
+            1
+          ],
+          "t0": 0,
+          "t1": 5
+        },
+        {
+          "counts": [
+            1,
+            0,
+            1
+          ],
+          "t0": 0,
+          "t1": 1
+        },
+        {
+          "counts": [
+            1,
+            1,
+            0
+          ],
+          "t0": 0,
+          "t1": -2
+        }
+      ],
+      "authoring_truth_effects": [
+        -3,
+        1,
+        4
+      ]
+    },
+    {
+      "id": 15,
+      "design_id": 5,
+      "family": "paired-cycle",
+      "world": 3,
+      "observations": [
+        {
+          "counts": [
+            0,
+            1,
+            1
+          ],
+          "t0": 0,
+          "t1": 0
+        },
+        {
+          "counts": [
+            1,
+            0,
+            1
+          ],
+          "t0": 0,
+          "t1": 0
+        },
+        {
+          "counts": [
+            1,
+            1,
+            0
+          ],
+          "t0": 0,
+          "t1": 0
+        }
+      ],
+      "authoring_truth_effects": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": 16,
+      "design_id": 6,
+      "family": "singleton-basis",
+      "world": 1,
+      "observations": [
+        {
+          "counts": [
+            0,
+            0,
+            1
+          ],
+          "t0": 0,
+          "t1": -1
+        },
+        {
+          "counts": [
+            0,
+            1,
+            0
+          ],
+          "t0": 0,
+          "t1": 5
+        },
+        {
+          "counts": [
+            1,
+            0,
+            0
+          ],
+          "t0": 0,
+          "t1": 2
+        }
+      ],
+      "authoring_truth_effects": [
+        2,
+        5,
+        -1
+      ]
+    },
+    {
+      "id": 17,
+      "design_id": 6,
+      "family": "singleton-basis",
+      "world": 2,
+      "observations": [
+        {
+          "counts": [
+            0,
+            0,
+            1
+          ],
+          "t0": 0,
+          "t1": 4
+        },
+        {
+          "counts": [
+            0,
+            1,
+            0
+          ],
+          "t0": 0,
+          "t1": 1
+        },
+        {
+          "counts": [
+            1,
+            0,
+            0
+          ],
+          "t0": 0,
+          "t1": -3
+        }
+      ],
+      "authoring_truth_effects": [
+        -3,
+        1,
+        4
+      ]
+    },
+    {
+      "id": 18,
+      "design_id": 6,
+      "family": "singleton-basis",
+      "world": 3,
+      "observations": [
+        {
+          "counts": [
+            0,
+            0,
+            1
+          ],
+          "t0": 0,
+          "t1": 0
+        },
+        {
+          "counts": [
+            0,
+            1,
+            0
+          ],
+          "t0": 0,
+          "t1": 0
+        },
+        {
+          "counts": [
+            1,
+            0,
+            0
+          ],
+          "t0": 0,
+          "t1": 0
+        }
+      ],
+      "authoring_truth_effects": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": 19,
+      "design_id": 7,
+      "family": "proportional",
+      "world": 1,
+      "observations": [
+        {
+          "counts": [
+            1,
+            1,
+            1
+          ],
+          "t0": 0,
+          "t1": 6
+        },
+        {
+          "counts": [
+            2,
+            2,
+            2
+          ],
+          "t0": 0,
+          "t1": 12
+        }
+      ],
+      "authoring_truth_effects": [
+        2,
+        5,
+        -1
+      ]
+    },
+    {
+      "id": 20,
+      "design_id": 7,
+      "family": "proportional",
+      "world": 2,
+      "observations": [
+        {
+          "counts": [
+            1,
+            1,
+            1
+          ],
+          "t0": 0,
+          "t1": 2
+        },
+        {
+          "counts": [
+            2,
+            2,
+            2
+          ],
+          "t0": 0,
+          "t1": 4
+        }
+      ],
+      "authoring_truth_effects": [
+        -3,
+        1,
+        4
+      ]
+    },
+    {
+      "id": 21,
+      "design_id": 7,
+      "family": "proportional",
+      "world": 3,
+      "observations": [
+        {
+          "counts": [
+            1,
+            1,
+            1
+          ],
+          "t0": 0,
+          "t1": 0
+        },
+        {
+          "counts": [
+            2,
+            2,
+            2
+          ],
+          "t0": 0,
+          "t1": 0
+        }
+      ],
+      "authoring_truth_effects": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": 22,
+      "design_id": 8,
+      "family": "missing-module",
+      "world": 1,
+      "observations": [
+        {
+          "counts": [
+            0,
+            1,
+            0
+          ],
+          "t0": 0,
+          "t1": 5
+        },
+        {
+          "counts": [
+            1,
+            0,
+            0
+          ],
+          "t0": 0,
+          "t1": 2
+        }
+      ],
+      "authoring_truth_effects": [
+        2,
+        5,
+        -1
+      ]
+    },
+    {
+      "id": 23,
+      "design_id": 8,
+      "family": "missing-module",
+      "world": 2,
+      "observations": [
+        {
+          "counts": [
+            0,
+            1,
+            0
+          ],
+          "t0": 0,
+          "t1": 1
+        },
+        {
+          "counts": [
+            1,
+            0,
+            0
+          ],
+          "t0": 0,
+          "t1": -3
+        }
+      ],
+      "authoring_truth_effects": [
+        -3,
+        1,
+        4
+      ]
+    },
+    {
+      "id": 24,
+      "design_id": 8,
+      "family": "missing-module",
+      "world": 3,
+      "observations": [
+        {
+          "counts": [
+            0,
+            1,
+            0
+          ],
+          "t0": 0,
+          "t1": 0
+        },
+        {
+          "counts": [
+            1,
+            0,
+            0
+          ],
+          "t0": 0,
+          "t1": 0
+        }
+      ],
+      "authoring_truth_effects": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": 25,
+      "design_id": 9,
+      "family": "missing-module",
+      "world": 1,
+      "observations": [
+        {
+          "counts": [
+            0,
+            0,
+            1
+          ],
+          "t0": 0,
+          "t1": -1
+        },
+        {
+          "counts": [
+            1,
+            0,
+            0
+          ],
+          "t0": 0,
+          "t1": 2
+        }
+      ],
+      "authoring_truth_effects": [
+        2,
+        5,
+        -1
+      ]
+    },
+    {
+      "id": 26,
+      "design_id": 9,
+      "family": "missing-module",
+      "world": 2,
+      "observations": [
+        {
+          "counts": [
+            0,
+            0,
+            1
+          ],
+          "t0": 0,
+          "t1": 4
+        },
+        {
+          "counts": [
+            1,
+            0,
+            0
+          ],
+          "t0": 0,
+          "t1": -3
+        }
+      ],
+      "authoring_truth_effects": [
+        -3,
+        1,
+        4
+      ]
+    },
+    {
+      "id": 27,
+      "design_id": 9,
+      "family": "missing-module",
+      "world": 3,
+      "observations": [
+        {
+          "counts": [
+            0,
+            0,
+            1
+          ],
+          "t0": 0,
+          "t1": 0
+        },
+        {
+          "counts": [
+            1,
+            0,
+            0
+          ],
+          "t0": 0,
+          "t1": 0
+        }
+      ],
+      "authoring_truth_effects": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": 28,
+      "design_id": 10,
+      "family": "missing-module",
+      "world": 1,
+      "observations": [
+        {
+          "counts": [
+            0,
+            0,
+            1
+          ],
+          "t0": 0,
+          "t1": -1
+        },
+        {
+          "counts": [
+            0,
+            1,
+            0
+          ],
+          "t0": 0,
+          "t1": 5
+        }
+      ],
+      "authoring_truth_effects": [
+        2,
+        5,
+        -1
+      ]
+    },
+    {
+      "id": 29,
+      "design_id": 10,
+      "family": "missing-module",
+      "world": 2,
+      "observations": [
+        {
+          "counts": [
+            0,
+            0,
+            1
+          ],
+          "t0": 0,
+          "t1": 4
+        },
+        {
+          "counts": [
+            0,
+            1,
+            0
+          ],
+          "t0": 0,
+          "t1": 1
+        }
+      ],
+      "authoring_truth_effects": [
+        -3,
+        1,
+        4
+      ]
+    },
+    {
+      "id": 30,
+      "design_id": 10,
+      "family": "missing-module",
+      "world": 3,
+      "observations": [
+        {
+          "counts": [
+            0,
+            0,
+            1
+          ],
+          "t0": 0,
+          "t1": 0
+        },
+        {
+          "counts": [
+            0,
+            1,
+            0
+          ],
+          "t0": 0,
+          "t1": 0
+        }
+      ],
+      "authoring_truth_effects": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": 31,
+      "design_id": 11,
+      "family": "linked-ratio",
+      "world": 1,
+      "observations": [
+        {
+          "counts": [
+            0,
+            0,
+            1
+          ],
+          "t0": 0,
+          "t1": -1
+        },
+        {
+          "counts": [
+            1,
+            2,
+            0
+          ],
+          "t0": 0,
+          "t1": 12
+        }
+      ],
+      "authoring_truth_effects": [
+        2,
+        5,
+        -1
+      ]
+    },
+    {
+      "id": 32,
+      "design_id": 11,
+      "family": "linked-ratio",
+      "world": 2,
+      "observations": [
+        {
+          "counts": [
+            0,
+            0,
+            1
+          ],
+          "t0": 0,
+          "t1": 4
+        },
+        {
+          "counts": [
+            1,
+            2,
+            0
+          ],
+          "t0": 0,
+          "t1": -1
+        }
+      ],
+      "authoring_truth_effects": [
+        -3,
+        1,
+        4
+      ]
+    },
+    {
+      "id": 33,
+      "design_id": 11,
+      "family": "linked-ratio",
+      "world": 3,
+      "observations": [
+        {
+          "counts": [
+            0,
+            0,
+            1
+          ],
+          "t0": 0,
+          "t1": 0
+        },
+        {
+          "counts": [
+            1,
+            2,
+            0
+          ],
+          "t0": 0,
+          "t1": 0
+        }
+      ],
+      "authoring_truth_effects": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": 34,
+      "design_id": 12,
+      "family": "linked-ratio",
+      "world": 1,
+      "observations": [
+        {
+          "counts": [
+            0,
+            1,
+            0
+          ],
+          "t0": 0,
+          "t1": 5
+        },
+        {
+          "counts": [
+            1,
+            0,
+            2
+          ],
+          "t0": 0,
+          "t1": 0
+        }
+      ],
+      "authoring_truth_effects": [
+        2,
+        5,
+        -1
+      ]
+    },
+    {
+      "id": 35,
+      "design_id": 12,
+      "family": "linked-ratio",
+      "world": 2,
+      "observations": [
+        {
+          "counts": [
+            0,
+            1,
+            0
+          ],
+          "t0": 0,
+          "t1": 1
+        },
+        {
+          "counts": [
+            1,
+            0,
+            2
+          ],
+          "t0": 0,
+          "t1": 5
+        }
+      ],
+      "authoring_truth_effects": [
+        -3,
+        1,
+        4
+      ]
+    },
+    {
+      "id": 36,
+      "design_id": 12,
+      "family": "linked-ratio",
+      "world": 3,
+      "observations": [
+        {
+          "counts": [
+            0,
+            1,
+            0
+          ],
+          "t0": 0,
+          "t1": 0
+        },
+        {
+          "counts": [
+            1,
+            0,
+            2
+          ],
+          "t0": 0,
+          "t1": 0
+        }
+      ],
+      "authoring_truth_effects": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": 37,
+      "design_id": 13,
+      "family": "linked-ratio",
+      "world": 1,
+      "observations": [
+        {
+          "counts": [
+            0,
+            0,
+            1
+          ],
+          "t0": 0,
+          "t1": -1
+        },
+        {
+          "counts": [
+            2,
+            1,
+            0
+          ],
+          "t0": 0,
+          "t1": 9
+        }
+      ],
+      "authoring_truth_effects": [
+        2,
+        5,
+        -1
+      ]
+    },
+    {
+      "id": 38,
+      "design_id": 13,
+      "family": "linked-ratio",
+      "world": 2,
+      "observations": [
+        {
+          "counts": [
+            0,
+            0,
+            1
+          ],
+          "t0": 0,
+          "t1": 4
+        },
+        {
+          "counts": [
+            2,
+            1,
+            0
+          ],
+          "t0": 0,
+          "t1": -5
+        }
+      ],
+      "authoring_truth_effects": [
+        -3,
+        1,
+        4
+      ]
+    },
+    {
+      "id": 39,
+      "design_id": 13,
+      "family": "linked-ratio",
+      "world": 3,
+      "observations": [
+        {
+          "counts": [
+            0,
+            0,
+            1
+          ],
+          "t0": 0,
+          "t1": 0
+        },
+        {
+          "counts": [
+            2,
+            1,
+            0
+          ],
+          "t0": 0,
+          "t1": 0
+        }
+      ],
+      "authoring_truth_effects": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": 40,
+      "design_id": 14,
+      "family": "linked-ratio",
+      "world": 1,
+      "observations": [
+        {
+          "counts": [
+            0,
+            1,
+            0
+          ],
+          "t0": 0,
+          "t1": 5
+        },
+        {
+          "counts": [
+            2,
+            0,
+            1
+          ],
+          "t0": 0,
+          "t1": 3
+        }
+      ],
+      "authoring_truth_effects": [
+        2,
+        5,
+        -1
+      ]
+    },
+    {
+      "id": 41,
+      "design_id": 14,
+      "family": "linked-ratio",
+      "world": 2,
+      "observations": [
+        {
+          "counts": [
+            0,
+            1,
+            0
+          ],
+          "t0": 0,
+          "t1": 1
+        },
+        {
+          "counts": [
+            2,
+            0,
+            1
+          ],
+          "t0": 0,
+          "t1": -2
+        }
+      ],
+      "authoring_truth_effects": [
+        -3,
+        1,
+        4
+      ]
+    },
+    {
+      "id": 42,
+      "design_id": 14,
+      "family": "linked-ratio",
+      "world": 3,
+      "observations": [
+        {
+          "counts": [
+            0,
+            1,
+            0
+          ],
+          "t0": 0,
+          "t1": 0
+        },
+        {
+          "counts": [
+            2,
+            0,
+            1
+          ],
+          "t0": 0,
+          "t1": 0
+        }
+      ],
+      "authoring_truth_effects": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": 43,
+      "design_id": 15,
+      "family": "linked-ratio",
+      "world": 1,
+      "observations": [
+        {
+          "counts": [
+            0,
+            1,
+            2
+          ],
+          "t0": 0,
+          "t1": 3
+        },
+        {
+          "counts": [
+            1,
+            0,
+            0
+          ],
+          "t0": 0,
+          "t1": 2
+        }
+      ],
+      "authoring_truth_effects": [
+        2,
+        5,
+        -1
+      ]
+    },
+    {
+      "id": 44,
+      "design_id": 15,
+      "family": "linked-ratio",
+      "world": 2,
+      "observations": [
+        {
+          "counts": [
+            0,
+            1,
+            2
+          ],
+          "t0": 0,
+          "t1": 9
+        },
+        {
+          "counts": [
+            1,
+            0,
+            0
+          ],
+          "t0": 0,
+          "t1": -3
+        }
+      ],
+      "authoring_truth_effects": [
+        -3,
+        1,
+        4
+      ]
+    },
+    {
+      "id": 45,
+      "design_id": 15,
+      "family": "linked-ratio",
+      "world": 3,
+      "observations": [
+        {
+          "counts": [
+            0,
+            1,
+            2
+          ],
+          "t0": 0,
+          "t1": 0
+        },
+        {
+          "counts": [
+            1,
+            0,
+            0
+          ],
+          "t0": 0,
+          "t1": 0
+        }
+      ],
+      "authoring_truth_effects": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": 46,
+      "design_id": 16,
+      "family": "linked-ratio",
+      "world": 1,
+      "observations": [
+        {
+          "counts": [
+            0,
+            2,
+            1
+          ],
+          "t0": 0,
+          "t1": 9
+        },
+        {
+          "counts": [
+            1,
+            0,
+            0
+          ],
+          "t0": 0,
+          "t1": 2
+        }
+      ],
+      "authoring_truth_effects": [
+        2,
+        5,
+        -1
+      ]
+    },
+    {
+      "id": 47,
+      "design_id": 16,
+      "family": "linked-ratio",
+      "world": 2,
+      "observations": [
+        {
+          "counts": [
+            0,
+            2,
+            1
+          ],
+          "t0": 0,
+          "t1": 6
+        },
+        {
+          "counts": [
+            1,
+            0,
+            0
+          ],
+          "t0": 0,
+          "t1": -3
+        }
+      ],
+      "authoring_truth_effects": [
+        -3,
+        1,
+        4
+      ]
+    },
+    {
+      "id": 48,
+      "design_id": 16,
+      "family": "linked-ratio",
+      "world": 3,
+      "observations": [
+        {
+          "counts": [
+            0,
+            2,
+            1
+          ],
+          "t0": 0,
+          "t1": 0
+        },
+        {
+          "counts": [
+            1,
+            0,
+            0
+          ],
+          "t0": 0,
+          "t1": 0
+        }
+      ],
+      "authoring_truth_effects": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": 49,
+      "design_id": 17,
+      "family": "coupled-chain",
+      "world": 1,
+      "observations": [
+        {
+          "counts": [
+            0,
+            1,
+            1
+          ],
+          "t0": 0,
+          "t1": 4
+        },
+        {
+          "counts": [
+            1,
+            1,
+            0
+          ],
+          "t0": 0,
+          "t1": 7
+        }
+      ],
+      "authoring_truth_effects": [
+        2,
+        5,
+        -1
+      ]
+    },
+    {
+      "id": 50,
+      "design_id": 17,
+      "family": "coupled-chain",
+      "world": 2,
+      "observations": [
+        {
+          "counts": [
+            0,
+            1,
+            1
+          ],
+          "t0": 0,
+          "t1": 5
+        },
+        {
+          "counts": [
+            1,
+            1,
+            0
+          ],
+          "t0": 0,
+          "t1": -2
+        }
+      ],
+      "authoring_truth_effects": [
+        -3,
+        1,
+        4
+      ]
+    },
+    {
+      "id": 51,
+      "design_id": 17,
+      "family": "coupled-chain",
+      "world": 3,
+      "observations": [
+        {
+          "counts": [
+            0,
+            1,
+            1
+          ],
+          "t0": 0,
+          "t1": 0
+        },
+        {
+          "counts": [
+            1,
+            1,
+            0
+          ],
+          "t0": 0,
+          "t1": 0
+        }
+      ],
+      "authoring_truth_effects": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": 52,
+      "design_id": 18,
+      "family": "coupled-chain",
+      "world": 1,
+      "observations": [
+        {
+          "counts": [
+            0,
+            1,
+            1
+          ],
+          "t0": 0,
+          "t1": 4
+        },
+        {
+          "counts": [
+            1,
+            0,
+            1
+          ],
+          "t0": 0,
+          "t1": 1
+        }
+      ],
+      "authoring_truth_effects": [
+        2,
+        5,
+        -1
+      ]
+    },
+    {
+      "id": 53,
+      "design_id": 18,
+      "family": "coupled-chain",
+      "world": 2,
+      "observations": [
+        {
+          "counts": [
+            0,
+            1,
+            1
+          ],
+          "t0": 0,
+          "t1": 5
+        },
+        {
+          "counts": [
+            1,
+            0,
+            1
+          ],
+          "t0": 0,
+          "t1": 1
+        }
+      ],
+      "authoring_truth_effects": [
+        -3,
+        1,
+        4
+      ]
+    },
+    {
+      "id": 54,
+      "design_id": 18,
+      "family": "coupled-chain",
+      "world": 3,
+      "observations": [
+        {
+          "counts": [
+            0,
+            1,
+            1
+          ],
+          "t0": 0,
+          "t1": 0
+        },
+        {
+          "counts": [
+            1,
+            0,
+            1
+          ],
+          "t0": 0,
+          "t1": 0
+        }
+      ],
+      "authoring_truth_effects": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": 55,
+      "design_id": 19,
+      "family": "coupled-chain",
+      "world": 1,
+      "observations": [
+        {
+          "counts": [
+            1,
+            0,
+            1
+          ],
+          "t0": 0,
+          "t1": 1
+        },
+        {
+          "counts": [
+            1,
+            1,
+            0
+          ],
+          "t0": 0,
+          "t1": 7
+        }
+      ],
+      "authoring_truth_effects": [
+        2,
+        5,
+        -1
+      ]
+    },
+    {
+      "id": 56,
+      "design_id": 19,
+      "family": "coupled-chain",
+      "world": 2,
+      "observations": [
+        {
+          "counts": [
+            1,
+            0,
+            1
+          ],
+          "t0": 0,
+          "t1": 1
+        },
+        {
+          "counts": [
+            1,
+            1,
+            0
+          ],
+          "t0": 0,
+          "t1": -2
+        }
+      ],
+      "authoring_truth_effects": [
+        -3,
+        1,
+        4
+      ]
+    },
+    {
+      "id": 57,
+      "design_id": 19,
+      "family": "coupled-chain",
+      "world": 3,
+      "observations": [
+        {
+          "counts": [
+            1,
+            0,
+            1
+          ],
+          "t0": 0,
+          "t1": 0
+        },
+        {
+          "counts": [
+            1,
+            1,
+            0
+          ],
+          "t0": 0,
+          "t1": 0
+        }
+      ],
+      "authoring_truth_effects": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": 58,
+      "design_id": 20,
+      "family": "repeat-separates",
+      "world": 1,
+      "observations": [
+        {
+          "counts": [
+            0,
+            0,
+            1
+          ],
+          "t0": 0,
+          "t1": -1
+        },
+        {
+          "counts": [
+            1,
+            1,
+            0
+          ],
+          "t0": 0,
+          "t1": 7
+        },
+        {
+          "counts": [
+            2,
+            1,
+            0
+          ],
+          "t0": 0,
+          "t1": 9
+        }
+      ],
+      "authoring_truth_effects": [
+        2,
+        5,
+        -1
+      ]
+    },
+    {
+      "id": 59,
+      "design_id": 20,
+      "family": "repeat-separates",
+      "world": 2,
+      "observations": [
+        {
+          "counts": [
+            0,
+            0,
+            1
+          ],
+          "t0": 0,
+          "t1": 4
+        },
+        {
+          "counts": [
+            1,
+            1,
+            0
+          ],
+          "t0": 0,
+          "t1": -2
+        },
+        {
+          "counts": [
+            2,
+            1,
+            0
+          ],
+          "t0": 0,
+          "t1": -5
+        }
+      ],
+      "authoring_truth_effects": [
+        -3,
+        1,
+        4
+      ]
+    },
+    {
+      "id": 60,
+      "design_id": 20,
+      "family": "repeat-separates",
+      "world": 3,
+      "observations": [
+        {
+          "counts": [
+            0,
+            0,
+            1
+          ],
+          "t0": 0,
+          "t1": 0
+        },
+        {
+          "counts": [
+            1,
+            1,
+            0
+          ],
+          "t0": 0,
+          "t1": 0
+        },
+        {
+          "counts": [
+            2,
+            1,
+            0
+          ],
+          "t0": 0,
+          "t1": 0
+        }
+      ],
+      "authoring_truth_effects": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": 61,
+      "design_id": 21,
+      "family": "repeat-separates",
+      "world": 1,
+      "observations": [
+        {
+          "counts": [
+            0,
+            1,
+            0
+          ],
+          "t0": 0,
+          "t1": 5
+        },
+        {
+          "counts": [
+            1,
+            0,
+            1
+          ],
+          "t0": 0,
+          "t1": 1
+        },
+        {
+          "counts": [
+            2,
+            0,
+            1
+          ],
+          "t0": 0,
+          "t1": 3
+        }
+      ],
+      "authoring_truth_effects": [
+        2,
+        5,
+        -1
+      ]
+    },
+    {
+      "id": 62,
+      "design_id": 21,
+      "family": "repeat-separates",
+      "world": 2,
+      "observations": [
+        {
+          "counts": [
+            0,
+            1,
+            0
+          ],
+          "t0": 0,
+          "t1": 1
+        },
+        {
+          "counts": [
+            1,
+            0,
+            1
+          ],
+          "t0": 0,
+          "t1": 1
+        },
+        {
+          "counts": [
+            2,
+            0,
+            1
+          ],
+          "t0": 0,
+          "t1": -2
+        }
+      ],
+      "authoring_truth_effects": [
+        -3,
+        1,
+        4
+      ]
+    },
+    {
+      "id": 63,
+      "design_id": 21,
+      "family": "repeat-separates",
+      "world": 3,
+      "observations": [
+        {
+          "counts": [
+            0,
+            1,
+            0
+          ],
+          "t0": 0,
+          "t1": 0
+        },
+        {
+          "counts": [
+            1,
+            0,
+            1
+          ],
+          "t0": 0,
+          "t1": 0
+        },
+        {
+          "counts": [
+            2,
+            0,
+            1
+          ],
+          "t0": 0,
+          "t1": 0
+        }
+      ],
+      "authoring_truth_effects": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": 64,
+      "design_id": 22,
+      "family": "repeat-separates",
+      "world": 1,
+      "observations": [
+        {
+          "counts": [
+            0,
+            0,
+            1
+          ],
+          "t0": 0,
+          "t1": -1
+        },
+        {
+          "counts": [
+            1,
+            1,
+            0
+          ],
+          "t0": 0,
+          "t1": 7
+        },
+        {
+          "counts": [
+            1,
+            2,
+            0
+          ],
+          "t0": 0,
+          "t1": 12
+        }
+      ],
+      "authoring_truth_effects": [
+        2,
+        5,
+        -1
+      ]
+    },
+    {
+      "id": 65,
+      "design_id": 22,
+      "family": "repeat-separates",
+      "world": 2,
+      "observations": [
+        {
+          "counts": [
+            0,
+            0,
+            1
+          ],
+          "t0": 0,
+          "t1": 4
+        },
+        {
+          "counts": [
+            1,
+            1,
+            0
+          ],
+          "t0": 0,
+          "t1": -2
+        },
+        {
+          "counts": [
+            1,
+            2,
+            0
+          ],
+          "t0": 0,
+          "t1": -1
+        }
+      ],
+      "authoring_truth_effects": [
+        -3,
+        1,
+        4
+      ]
+    },
+    {
+      "id": 66,
+      "design_id": 22,
+      "family": "repeat-separates",
+      "world": 3,
+      "observations": [
+        {
+          "counts": [
+            0,
+            0,
+            1
+          ],
+          "t0": 0,
+          "t1": 0
+        },
+        {
+          "counts": [
+            1,
+            1,
+            0
+          ],
+          "t0": 0,
+          "t1": 0
+        },
+        {
+          "counts": [
+            1,
+            2,
+            0
+          ],
+          "t0": 0,
+          "t1": 0
+        }
+      ],
+      "authoring_truth_effects": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": 67,
+      "design_id": 23,
+      "family": "repeat-separates",
+      "world": 1,
+      "observations": [
+        {
+          "counts": [
+            0,
+            1,
+            0
+          ],
+          "t0": 0,
+          "t1": 5
+        },
+        {
+          "counts": [
+            1,
+            0,
+            1
+          ],
+          "t0": 0,
+          "t1": 1
+        },
+        {
+          "counts": [
+            1,
+            0,
+            2
+          ],
+          "t0": 0,
+          "t1": 0
+        }
+      ],
+      "authoring_truth_effects": [
+        2,
+        5,
+        -1
+      ]
+    },
+    {
+      "id": 68,
+      "design_id": 23,
+      "family": "repeat-separates",
+      "world": 2,
+      "observations": [
+        {
+          "counts": [
+            0,
+            1,
+            0
+          ],
+          "t0": 0,
+          "t1": 1
+        },
+        {
+          "counts": [
+            1,
+            0,
+            1
+          ],
+          "t0": 0,
+          "t1": 1
+        },
+        {
+          "counts": [
+            1,
+            0,
+            2
+          ],
+          "t0": 0,
+          "t1": 5
+        }
+      ],
+      "authoring_truth_effects": [
+        -3,
+        1,
+        4
+      ]
+    },
+    {
+      "id": 69,
+      "design_id": 23,
+      "family": "repeat-separates",
+      "world": 3,
+      "observations": [
+        {
+          "counts": [
+            0,
+            1,
+            0
+          ],
+          "t0": 0,
+          "t1": 0
+        },
+        {
+          "counts": [
+            1,
+            0,
+            1
+          ],
+          "t0": 0,
+          "t1": 0
+        },
+        {
+          "counts": [
+            1,
+            0,
+            2
+          ],
+          "t0": 0,
+          "t1": 0
+        }
+      ],
+      "authoring_truth_effects": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": 70,
+      "design_id": 24,
+      "family": "repeat-separates",
+      "world": 1,
+      "observations": [
+        {
+          "counts": [
+            0,
+            1,
+            1
+          ],
+          "t0": 0,
+          "t1": 4
+        },
+        {
+          "counts": [
+            0,
+            2,
+            1
+          ],
+          "t0": 0,
+          "t1": 9
+        },
+        {
+          "counts": [
+            1,
+            0,
+            0
+          ],
+          "t0": 0,
+          "t1": 2
+        }
+      ],
+      "authoring_truth_effects": [
+        2,
+        5,
+        -1
+      ]
+    },
+    {
+      "id": 71,
+      "design_id": 24,
+      "family": "repeat-separates",
+      "world": 2,
+      "observations": [
+        {
+          "counts": [
+            0,
+            1,
+            1
+          ],
+          "t0": 0,
+          "t1": 5
+        },
+        {
+          "counts": [
+            0,
+            2,
+            1
+          ],
+          "t0": 0,
+          "t1": 6
+        },
+        {
+          "counts": [
+            1,
+            0,
+            0
+          ],
+          "t0": 0,
+          "t1": -3
+        }
+      ],
+      "authoring_truth_effects": [
+        -3,
+        1,
+        4
+      ]
+    },
+    {
+      "id": 72,
+      "design_id": 24,
+      "family": "repeat-separates",
+      "world": 3,
+      "observations": [
+        {
+          "counts": [
+            0,
+            1,
+            1
+          ],
+          "t0": 0,
+          "t1": 0
+        },
+        {
+          "counts": [
+            0,
+            2,
+            1
+          ],
+          "t0": 0,
+          "t1": 0
+        },
+        {
+          "counts": [
+            1,
+            0,
+            0
+          ],
+          "t0": 0,
+          "t1": 0
+        }
+      ],
+      "authoring_truth_effects": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": 73,
+      "design_id": 25,
+      "family": "repeat-separates",
+      "world": 1,
+      "observations": [
+        {
+          "counts": [
+            0,
+            1,
+            1
+          ],
+          "t0": 0,
+          "t1": 4
+        },
+        {
+          "counts": [
+            0,
+            1,
+            2
+          ],
+          "t0": 0,
+          "t1": 3
+        },
+        {
+          "counts": [
+            1,
+            0,
+            0
+          ],
+          "t0": 0,
+          "t1": 2
+        }
+      ],
+      "authoring_truth_effects": [
+        2,
+        5,
+        -1
+      ]
+    },
+    {
+      "id": 74,
+      "design_id": 25,
+      "family": "repeat-separates",
+      "world": 2,
+      "observations": [
+        {
+          "counts": [
+            0,
+            1,
+            1
+          ],
+          "t0": 0,
+          "t1": 5
+        },
+        {
+          "counts": [
+            0,
+            1,
+            2
+          ],
+          "t0": 0,
+          "t1": 9
+        },
+        {
+          "counts": [
+            1,
+            0,
+            0
+          ],
+          "t0": 0,
+          "t1": -3
+        }
+      ],
+      "authoring_truth_effects": [
+        -3,
+        1,
+        4
+      ]
+    },
+    {
+      "id": 75,
+      "design_id": 25,
+      "family": "repeat-separates",
+      "world": 3,
+      "observations": [
+        {
+          "counts": [
+            0,
+            1,
+            1
+          ],
+          "t0": 0,
+          "t1": 0
+        },
+        {
+          "counts": [
+            0,
+            1,
+            2
+          ],
+          "t0": 0,
+          "t1": 0
+        },
+        {
+          "counts": [
+            1,
+            0,
+            0
+          ],
+          "t0": 0,
+          "t1": 0
+        }
+      ],
+      "authoring_truth_effects": [
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "queries": [
+    [
+      0,
+      0,
+      1
+    ],
+    [
+      0,
+      0,
+      2
+    ],
+    [
+      0,
+      1,
+      0
+    ],
+    [
+      0,
+      1,
+      1
+    ],
+    [
+      0,
+      1,
+      2
+    ],
+    [
+      0,
+      2,
+      0
+    ],
+    [
+      0,
+      2,
+      1
+    ],
+    [
+      0,
+      2,
+      2
+    ],
+    [
+      1,
+      0,
+      0
+    ],
+    [
+      1,
+      0,
+      1
+    ],
+    [
+      1,
+      0,
+      2
+    ],
+    [
+      1,
+      1,
+      0
+    ],
+    [
+      1,
+      1,
+      1
+    ],
+    [
+      1,
+      1,
+      2
+    ],
+    [
+      1,
+      2,
+      0
+    ],
+    [
+      1,
+      2,
+      1
+    ],
+    [
+      1,
+      2,
+      2
+    ],
+    [
+      2,
+      0,
+      0
+    ],
+    [
+      2,
+      0,
+      1
+    ],
+    [
+      2,
+      0,
+      2
+    ],
+    [
+      2,
+      1,
+      0
+    ],
+    [
+      2,
+      1,
+      1
+    ],
+    [
+      2,
+      1,
+      2
+    ],
+    [
+      2,
+      2,
+      0
+    ],
+    [
+      2,
+      2,
+      1
+    ],
+    [
+      2,
+      2,
+      2
+    ]
+  ]
+}
