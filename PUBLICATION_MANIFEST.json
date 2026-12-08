@@ -1,0 +1,137 @@
+{
+  "files": {
+    ".github/workflows/pages.yml": {
+      "bytes": 1218,
+      "sha256": "6127eeb64950c742d50ed9ae1faa51b0ea1b2065306d0ed9d046ba9dcb54ea37"
+    },
+    ".gitignore": {
+      "bytes": 39,
+      "sha256": "3e2d8d9c57ef4bdfebee46d0f129eed3e81610310bdd43082c19978bf5f6b3c8"
+    },
+    "DESIGN.md": {
+      "bytes": 2904,
+      "sha256": "50c2967edc907943523e999d32803b5b4067410d0d5d519e199ca4a503edc751"
+    },
+    "FINDINGS.md": {
+      "bytes": 2519,
+      "sha256": "6da6d7f9c9f63aaa4086c5b2a134c0ca56dcaaf6fd1013d55a314c128c8ee8f6"
+    },
+    "LICENSE": {
+      "bytes": 1070,
+      "sha256": "bd954687179fe6089d2bfb70b961e257a5e3d08c612a74b4238340996846700b"
+    },
+    "NOTICE.md": {
+      "bytes": 995,
+      "sha256": "e4799d1c6c1798d9bc286192e78793923277749e30db4dc2dffdae12b9e332f5"
+    },
+    "PROTOCOL.md": {
+      "bytes": 5662,
+      "sha256": "6543fa4d2f16512abdf405926ad127a5a73bb6c67f83a23d33f0fdccf9de5f1a"
+    },
+    "QA.md": {
+      "bytes": 3831,
+      "sha256": "65a41833a572cf3e0bcaa8dde90eeb16646bf290ef12e17c832ead11e7b320c9"
+    },
+    "README.md": {
+      "bytes": 3115,
+      "sha256": "6097668aa110241224dea287d739daa7760f40cd708eb3430498551566526efe"
+    },
+    "SOURCES.md": {
+      "bytes": 4185,
+      "sha256": "d2d6d27963ad4997547f2cc1baf279e11b6049561953b304d692f1ad1a7db3fc"
+    },
+    "build.py": {
+      "bytes": 1543,
+      "sha256": "2a62601f72be001e7c58c5ec46aecc1bc24ce5c242ade2c6062ac4a0e2cb37f3"
+    },
+    "inputs/cohort.json": {
+      "bytes": 47561,
+      "sha256": "50061f795092709987bd397ad39aee3b9f5e8d8a21c23cb92d2f834caad65783"
+    },
+    "inputs/seal.json": {
+      "bytes": 356,
+      "sha256": "84563f3241b80f285b7e0767a13f2b66421f85c64ee67844ceb0f5153a325504"
+    },
+    "research/check_controls.py": {
+      "bytes": 4777,
+      "sha256": "ea8b6d59a83dab9fcfe240323f6a0f60f8e1783388604ad93b0efdc96380b72c"
+    },
+    "research/check_study.py": {
+      "bytes": 4913,
+      "sha256": "9228b4cd8dcb15c1d1af6424e95d2579be04196018d6f083d836f1e4fd1e2e2e"
+    },
+    "research/generate_inputs.py": {
+      "bytes": 2126,
+      "sha256": "6354b584f25cac497f565528c307ac17029eecf6aa946172789411f643996a49"
+    },
+    "research/seal.py": {
+      "bytes": 631,
+      "sha256": "b236a78d4beb913ec4f60b61f790675f21b2479bdf08c9e52612d7e94e42d882"
+    },
+    "research/study.py": {
+      "bytes": 5619,
+      "sha256": "4a2a82e7ba69f3bd3e3a7f5351f829470842fb8f104b25dd48296286f13e7601"
+    },
+    "results/commands-timed-replay.json": {
+      "bytes": 3482,
+      "sha256": "7e8463c690a49f7c4ca47fe0b6a63ef69071743351e945e8aeba1e29e874c8c9"
+    },
+    "results/controls.json": {
+      "bytes": 486,
+      "sha256": "bdffcd0f0ad4877cc989b6890896240c4540518c23244e9a90bd712886a8b99e"
+    },
+    "results/environment.json": {
+      "bytes": 269,
+      "sha256": "811c3f813d43e951ab2619bffea02e04982c635e86a9976418cea2e66601938e"
+    },
+    "results/independent-check.json": {
+      "bytes": 698,
+      "sha256": "349a01cbb478197a1016e3476ce500f9d9d7e48c708ad8bf423d3d9f622bdb6b"
+    },
+    "results/study.json": {
+      "bytes": 1412043,
+      "sha256": "6e39b43c9659e439d6889d29aff0ae79b5160376d94ef5a942d892d1bed37f52"
+    },
+    "src/app.js": {
+      "bytes": 12567,
+      "sha256": "efcfcc9edde6bcfc29bcdc400d37cf9e2d7bf07a842623c059b57de888a73b79"
+    },
+    "src/index.html": {
+      "bytes": 11380,
+      "sha256": "666da5e735614b5b180d89ff942597fd288a3f54b641b5998e5cfe79aed5cfa8"
+    },
+    "src/style.css": {
+      "bytes": 11038,
+      "sha256": "ee8573a7d5e140ab20952b766ce6bd4526a8394e238ca550ae8c8868bf405d69"
+    },
+    "wait_for_artifact.py": {
+      "bytes": 882,
+      "sha256": "09a93b9229fc24c12dc1af2f491efe763ba3f2a4ad3188c97fd3e5d72b94258b"
+    },
+    "website/404.html": {
+      "bytes": 291,
+      "sha256": "8f5c06898983858876dbede3264428a18f76240a6110cf677408024fad7021cb"
+    },
+    "website/NOTICE.md": {
+      "bytes": 995,
+      "sha256": "e4799d1c6c1798d9bc286192e78793923277749e30db4dc2dffdae12b9e332f5"
+    },
+    "website/app.427eeda84d27ae35.js": {
+      "bytes": 12616,
+      "sha256": "427eeda84d27ae35501470a412236dc3ed65e498203d677d5a258dd1f3fa7554"
+    },
+    "website/index.html": {
+      "bytes": 11396,
+      "sha256": "d3b23acba27d0edc7f2e1fcaf06377d27e03deba9b7f398162cda4e30bb73b30"
+    },
+    "website/study.json": {
+      "bytes": 799627,
+      "sha256": "dae847d4c26885bba1924714c72a2351b4de0adcae0858c5119f4f02c00a8ace"
+    },
+    "website/style.css": {
+      "bytes": 11038,
+      "sha256": "ee8573a7d5e140ab20952b766ce6bd4526a8394e238ca550ae8c8868bf405d69"
+    }
+  },
+  "scope": "Every public release file except this manifest; acquired sources and private QA/contact files excluded"
+}
